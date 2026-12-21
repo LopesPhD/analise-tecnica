@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Análise de Técnica por Vídeo no Claude</title>
-<meta name="description" content="Mande o vídeo do aluno para o Claude e receba em poucos minutos nota de 0 a 100 por repetição, vídeo com painel de análise, relatório em PDF e mensagem pronta para o WhatsApp. Pagamento único de R$ 97.">
+<meta name="description" content="Mande o vídeo do aluno para o Claude e receba em poucos minutos nota de 0 a 100 por repetição, vídeo com painel de análise, relatório em PDF e mensagem pronta para o WhatsApp. Grátis por tempo limitado (de R$ 97 por R$ 0).">
 <meta property="og:title" content="Análise de Técnica por Vídeo no Claude">
-<meta property="og:description" content="Nota por repetição, vídeo com painel, PDF e mensagem para o aluno. Pagamento único de R$ 97, sem mensalidade.">
+<meta property="og:description" content="Nota por repetição, vídeo com painel, PDF e mensagem para o aluno. Grátis por tempo limitado: de R$ 97 por R$ 0.">
 <meta property="og:image" content="midia/painel.jpg">
 <meta name="theme-color" content="#0b1726">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,6 +63,7 @@ h3{font-size:1.15rem;font-weight:800;margin-bottom:6px}
 .price-inline{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
 .price-inline b{font-size:2.4rem;font-weight:900;color:#fff}
 .price-inline span{color:var(--mut);font-weight:600}
+.price-inline .old{font-size:1.4rem;color:var(--mut);font-weight:700}
 .phone{position:relative;justify-self:center;width:min(340px,100%);border-radius:30px;padding:10px;background:#050c15;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
 .phone video{border-radius:22px;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
 .sound{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);background:rgba(11,23,38,.85);border:1px solid var(--line);color:#fff;font:700 .85rem "Archivo";padding:9px 16px;border-radius:999px;cursor:pointer;white-space:nowrap}
@@ -145,7 +146,7 @@ h3{font-size:1.15rem;font-weight:800;margin-bottom:6px}
 .offer li b{color:#0b1726;white-space:nowrap}
 .big{text-align:center;margin:6px 0 20px}
 .big .old{color:#7a8798;font-weight:600}
-.big .val{font-size:3.6rem;font-weight:900;line-height:1;letter-spacing:-.03em}
+.big .val{color:var(--ok);font-size:3.6rem;font-weight:900;line-height:1;letter-spacing:-.03em}
 .big .val small{font-size:1.4rem;vertical-align:super;margin-right:4px}
 .big .note{color:#36475c;font-weight:700;margin-top:6px}
 .offer .btn{width:100%}
@@ -194,7 +195,7 @@ footer p+p{margin-top:6px}
 </head>
 <body>
 
-<div class="topbar">Pagamento único de R$ 97 · sem mensalidade <span>· requer Claude em plano pago</span></div>
+<div class="topbar">Grátis por tempo limitado: de <s>R$ 97</s> por R$ 0 <span>· requer Claude em plano pago</span></div>
 
 <!-- HERO -->
 <section class="hero" id="topo">
@@ -208,10 +209,10 @@ footer p+p{margin-top:6px}
         <li>Instala uma vez, copiando e colando uma mensagem</li>
         <li>Analise quantos alunos quiser, sem pagar por análise</li>
       </ul>
-      <div class="price-inline"><b>R$ 97</b><span>pagamento único, acesso para sempre</span></div>
-      <a class="btn js-buy" href="#oferta">Quero a Análise de Técnica</a>
+      <div class="price-inline"><s class="old">R$ 97</s><b>Grátis</b><span>por tempo limitado</span></div>
+      <a class="btn js-buy" href="#oferta">Quero receber grátis</a>
       <div class="need"><b>⚠️ Importante:</b> para usar, você precisa ter o <b>Claude em plano pago</b> (Pro ou superior), contratado à parte com a Anthropic. No plano grátis não funciona.</div>
-      <p class="micro">Garantia de 7 dias.</p>
+      <p class="micro">Cadastro rápido e acesso na hora, sem cartão de crédito.</p>
     </div>
     <div class="phone reveal">
       <video id="heroVid" src="midia/reel.mp4" poster="midia/capa-reel.jpg" autoplay muted loop playsinline preload="metadata"></video>
@@ -227,11 +228,11 @@ footer p+p{margin-top:6px}
       <span class="eyebrow">Assista antes de decidir</span>
       <h2>O sistema explicado <span class="hl">em 2 minutos</span></h2>
       <p class="lead">Veja qual problema ele resolve, como funciona na prática e o que você entrega ao aluno depois de cada vídeo analisado.</p>
-      <a class="btn js-buy" href="#oferta" style="margin-top:26px">Quero a Análise de Técnica</a>
-      <p class="micro">R$ 97 · pagamento único · requer Claude em plano pago</p>
+      <a class="btn js-buy" href="#oferta" style="margin-top:26px">Quero receber grátis</a>
+      <p class="micro">De R$ 97 por R$ 0 · por tempo limitado · requer Claude em plano pago</p>
     </div>
     <div class="phone reveal">
-      <video src="midia/apresentacao.mp4" poster="midia/capa-apresentacao.jpg" controls playsinline preload="none"></video>
+      <video src="midia/apresentacao.mp4?v=2" poster="midia/capa-apresentacao.jpg" controls playsinline preload="none"></video>
     </div>
   </div>
 </section>
@@ -390,7 +391,7 @@ footer p+p{margin-top:6px}
 <!-- PARA QUEM -->
 <section>
   <div class="wrap">
-    <div class="center"><span class="eyebrow">Confira antes de comprar</span><h2>É para você?</h2></div>
+    <div class="center"><span class="eyebrow">Confira antes de baixar</span><h2>É para você?</h2></div>
     <div class="fit">
       <div class="yes reveal">
         <h3>É para você se</h3>
@@ -417,9 +418,9 @@ footer p+p{margin-top:6px}
 <section id="oferta">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow">Oferta</span>
-      <h2>Pague uma vez e use para sempre</h2>
-      <p class="lead">Sem mensalidade e sem cobrança por análise. A skill fica na sua conta do Claude.</p>
+      <span class="eyebrow">Por tempo limitado</span>
+      <h2>O kit completo, <span class="hl">de graça</span></h2>
+      <p class="lead">Sem mensalidade e sem cobrança por análise. A skill fica na sua conta do Claude para sempre.</p>
     </div>
     <div class="offer reveal">
       <div class="head">KIT ANÁLISE DE TÉCNICA</div>
@@ -434,13 +435,14 @@ footer p+p{margin-top:6px}
         </ul>
         <div class="need need-light"><b>⚠️ Requer Claude em plano pago</b> (Pro ou superior), contratado à parte. No plano grátis não funciona.</div>
         <div class="big">
-          <div class="val"><small>R$</small>97</div>
-          <div class="note">pagamento único · acesso imediato</div>
+          <div class="old">De <s>R$ 97</s> por</div>
+          <div class="val">GRÁTIS</div>
+          <div class="note">acesso imediato · por tempo limitado</div>
         </div>
-        <a class="btn js-buy" href="#oferta">Comprar agora</a>
+        <a class="btn js-buy" href="#oferta">Quero receber grátis</a>
         <div class="seal">
           <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#2fbf71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-          <span><b>Garantia de 7 dias.</b> Se não gostar, pede o reembolso dentro do prazo e recebe 100% de volta.</span>
+          <span><b>Sem cartão de crédito.</b> Você faz um cadastro rápido e acessa o kit na área do aluno.</span>
         </div>
       </div>
     </div>
@@ -453,7 +455,7 @@ footer p+p{margin-top:6px}
   <div class="wrap">
     <div class="center"><span class="eyebrow">Dúvidas</span><h2>Perguntas frequentes</h2></div>
     <div class="faq">
-      <details><summary>Tenho que pagar mensalidade?</summary><p>Para nós, não: são R$ 97 uma vez só. O que você precisa manter é a sua assinatura paga do Claude (Pro ou superior), que é contratada direto com a Anthropic.</p></details>
+      <details><summary>É grátis mesmo?</summary><p>Sim, por tempo limitado: você não paga nada pela skill nem por análise. O que você precisa manter é a sua assinatura paga do Claude (Pro ou superior), que é contratada direto com a Anthropic.</p></details>
       <details><summary>Funciona no plano grátis do Claude?</summary><p>Não. A skill precisa dos recursos de executar código e criar arquivos do Claude, que usamos com o plano pago.</p></details>
       <details><summary>Preciso saber programar?</summary><p>Não. A instalação é colar uma mensagem numa conversa, e o uso é mandar o vídeo com o nome do aluno. O kit tem um manual e dois vídeos mostrando cada clique.</p></details>
       <details><summary>Como o aluno deve filmar?</summary><p>De lado (de perfil), com o celular parado e o corpo inteiro aparecendo do começo ao fim da série. Se o vídeo foi filmado de frente ou na diagonal, o relatório avisa que a análise não é confiável.</p></details>
@@ -461,7 +463,7 @@ footer p+p{margin-top:6px}
       <details><summary>Quanto tempo leva cada análise?</summary><p>Poucos minutos por vídeo, dependendo do tamanho do vídeo. Você pode fazer outras coisas enquanto o Claude trabalha.</p></details>
       <details><summary>Sai com o meu nome?</summary><p>Sim. O relatório em PDF e o painel saem com o seu nome e CREF, que você informa uma vez na instalação.</p></details>
       <details><summary>Substitui o professor?</summary><p>Não. O sistema mede ângulos, tempos e velocidades e aponta os erros mais prováveis. A decisão sobre o que corrigir e como continua sendo sua.</p></details>
-      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Pede o reembolso dentro do prazo e recebe o valor de volta.</p></details>
+      <details><summary>Por que pedem meu WhatsApp?</summary><p>Para avisar sobre atualizações da skill, novos exercícios e conteúdos para professores. Você pode pedir para sair a qualquer momento.</p></details>
     </div>
   </div>
 </section>
@@ -470,9 +472,9 @@ footer p+p{margin-top:6px}
 <section class="final">
   <div class="wrap">
     <h2>Seu aluno manda o vídeo.<br><span class="hl">Você devolve uma análise de verdade.</span></h2>
-    <p class="lead" style="margin:14px auto 26px">R$ 97, pagamento único. Instale hoje e analise o primeiro aluno ainda hoje.</p>
-    <a class="btn js-buy" href="#oferta">Quero a Análise de Técnica</a>
-    <p class="micro"><b style="color:#fff">Requer Claude em plano pago (Pro ou superior)</b> · Garantia de 7 dias</p>
+    <p class="lead" style="margin:14px auto 26px">Grátis por tempo limitado. Instale hoje e analise o primeiro aluno ainda hoje.</p>
+    <a class="btn js-buy" href="#oferta">Quero receber grátis</a>
+    <p class="micro"><b style="color:#fff">Requer Claude em plano pago (Pro ou superior)</b> · De R$ 97 por R$ 0</p>
   </div>
 </section>
 
@@ -484,13 +486,13 @@ footer p+p{margin-top:6px}
 </footer>
 
 <div class="sticky" id="sticky">
-  <div class="p">R$ 97<span>pagamento único</span></div>
-  <a class="btn js-buy" href="#oferta">Comprar agora</a>
+  <div class="p">Grátis<span>de <s>R$ 97</s> por R$ 0</span></div>
+  <a class="btn js-buy" href="#oferta">Quero grátis</a>
 </div>
 
 <script>
 /* === LINK DO CHECKOUT: troque pelo link da Hotmart quando o produto estiver criado === */
-var CHECKOUT = "https://pay.hotmart.com/X109071812Y";
+var CHECKOUT = "https://www.isulbra.com.br/site/curso/analisador-de-movimento-por-ia-meu-treino-certo-1596.html";
 
 (function(){
   // botões de compra: vão ao checkout (com UTMs repassadas) ou, sem link, para a oferta
